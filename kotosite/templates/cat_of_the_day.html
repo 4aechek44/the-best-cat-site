@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>⭐ Кот дня</h1>
+<p>Каждый день новый кот!</p>
+
+<div class="random-day">
+    <img src="{{ cat.url }}" alt="Случайный кот">
+</div>
+
+{% endblock %}

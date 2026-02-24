@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>КотоМир</h1>
+    <p>Добро пожаловать в КотоМир! Здесь вы найдете все, что связано с кошками: от милых фотографий до интересных фактов. Исследуйте сайт и наслаждайтесь!</p>
+    <h2>Что можно делать на сайте:</h2>
+<ul>
+    <li>🖼 <strong>Галерея</strong> — смотреть красивые фото котов</li>
+    <li>🎲 <strong>Рандом</strong> — получить случайного кота по кнопке</li>
+    <li>😹 <strong>Мемы</strong> — смешные картинки с котами</li>
+    <li>🎮 <strong>Игра</strong> — пиксельная мини-игра с котом</li>
+    <li>⭐ <strong>Кот дня</strong> — каждый день новый особенный кот</li>
+    <li>📚 <strong>Факты</strong> — интересные факты о кошках</li>
+</ul>
+    <img src="{{ url_for('static', filename='images/pixel_cat.png') }}" 
+    alt="пиксельный кот" 
+    style="position: relative; width: 170px; bottom: 880px; left: -40px;">
+    
+    <img src="{{ url_for('static', filename='images/pixel_cat2.png') }}" 
+    alt="пиксельный кот" 
+    style="width: 70px; position: relative; bottom: 1530px; right: -420px;">
+
+    <img src="{{ url_for('static', filename='images/pixel_cat3.png') }}" 
+    alt="пиксельный кот"
+    style="width: 100px; position: relative; bottom: 1300px; right: -670px;">
+
+    <img src="{{ url_for('static', filename='images/kuda.jpg') }}" alt="куда"
+    alt="пасхалка"
+    style="width: 1000px; position: relative; bottom: -1000px; right: -400px;">
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="text-align: center; padding: 2rem;">
+    <h1>Кото-кликер</h1>
+    <p style="font-size: 1.2rem; color: var(--text-soft);">Кликай на кота чтобы набрать очки!</p>
+    
+    <div style="margin: 2rem 0;">
+        <div style="font-size: 3rem; font-weight: 800; color: var(--pink-dark);" id="score">0</div>
+        <div style="font-size: 0.9rem; color: var(--text-soft);">кликов</div>
+    </div>
+    
+    <div style="margin: 2rem auto; max-width: 300px;">
+        <img id="cat" 
+             src="{{ url_for('static', filename='images/pixel_cat.png') }}" 
+             style="width: 200px; cursor: pointer; transition: transform 0.1s;"
+             alt="кот">
+    </div>
+    
+    <button onclick="resetGame()" style="padding: 0.5rem 1.5rem; background: var(--lavender); border: none; border-radius: 20px; font-weight: 700; cursor: pointer;">
+        Сбросить счёт
+    </button>
+</div>
+
+<script>
+let score = 0;
+const cat = document.getElementById('cat');
+const scoreDisplay = document.getElementById('score');
+
+// Клик по коту
+cat.addEventListener('click', function() {
+    score++;
+    scoreDisplay.textContent = score;
+    
+    // Анимация подпрыгивания
+    cat.style.transform = 'scale(1.1) rotate(5deg)';
+    setTimeout(() => {
+        cat.style.transform = 'scale(1) rotate(0deg)';
+    }, 100);
+});
+
+// Сброс
+function resetGame() {
+    score = 0;
+    scoreDisplay.textContent = score;
+}
+</script>
+{% endblock %}

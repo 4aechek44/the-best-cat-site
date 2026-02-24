@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CatsWorld</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="/">🏠 Главная</a>
+    <a href="/gallery">🖼 Галерея</a>
+    <a href="/random">🎲 Рандом</a>
+    <a href="/memes">😹 Мемы</a>
+    <a href="/game">🎮 Игра</a>
+    <a href="/cat_of_the_day">⭐ Кот дня</a>
+    <a href="/facts">📚 Факты</a>
+</nav>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+</body>
+</html>

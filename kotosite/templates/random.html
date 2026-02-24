@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>🎲 Случайный кот</h1>
+<p>Каждый раз новый!</p>
+
+<div class="random-card">
+    <img src="{{ cat.url }}" alt="Случайный кот">
+</div>
+
+<a href="/random" class="load-more-btn">Другой кот! 🐾</a>
+{% endblock %}

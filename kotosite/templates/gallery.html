@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>🐱 Галерея котов</h1>
+<p>Смотри на этих красавцев!</p>
+
+<div class="gallery-grid">
+    {% for cat in cats %}
+    <div class="gallery-card">
+        <img src="{{ cat.url }}" alt="Котик">
+    </div>
+    {% endfor %}
+</div>
+
+<a href="/gallery" class="load-more-btn">Ещё котов! 🐾</a>
+{% endblock %}

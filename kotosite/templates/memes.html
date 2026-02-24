@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Мемы с котами</h1>
+<p>Загружаем мемы из Reddit...</p>
+
+<div id="memes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; padding: 2rem;"></div>
+
+<script>
+fetch('/api/reddit-memes')
+    .then(r => r.json())
+    .then(data => {
+        const grid = document.getElementById('memes-grid');
+        
+        data.memes.forEach(meme => {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <img src="${meme.url}" style="width: 100%; border-radius: 10px;">
+                <p style="margin-top: 0.5rem;">${meme.title}</p>
+            `;
+            grid.appendChild(div);
+        });
+    });
+</script>
+{% endblock %}
