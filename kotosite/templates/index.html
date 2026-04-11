@@ -2,9 +2,21 @@
 
 {% block content %}
 
+<img src="{{ url_for('static', filename='images/pixel_cat.png') }}" 
+    alt="пиксельный кот" 
+    style="width: 150px; position: fixed; bottom: 20px; left: 20px;">
+
+<img src="{{ url_for('static', filename='images/pixel_cat2.png') }}" 
+    alt="пиксельный кот" 
+    style="width: 60px; position: fixed; top: 80px; right: 750px;">
+
+<img src="{{ url_for('static', filename='images/pixel_cat3.png') }}" 
+    alt="пиксельный кот"
+    style="width: 90px; position: fixed; top: 280px; right: 400px;">
+
 <h1>КотоМир</h1>
-    <p>Добро пожаловать в КотоМир! Здесь вы найдете все, что связано с кошками: от милых фотографий до интересных фактов. Исследуйте сайт и наслаждайтесь!</p>
-    <h2>Что можно делать на сайте:</h2>
+<p>Добро пожаловать в КотоМир! Здесь вы найдете все, что связано с кошками: от милых фотографий до интересных фактов. Исследуйте сайт и наслаждайтесь!</p>
+<h2>Что можно делать на сайте:</h2>
 <ul>
     <li>🖼 <strong>Галерея</strong> — смотреть красивые фото котов</li>
     <li>🎲 <strong>Рандом</strong> — получить случайного кота по кнопке</li>
@@ -13,19 +25,5 @@
     <li>⭐ <strong>Кот дня</strong> — каждый день новый особенный кот</li>
     <li>📚 <strong>Факты</strong> — интересные факты о кошках</li>
 </ul>
-    <img src="{{ url_for('static', filename='images/pixel_cat.png') }}" 
-    alt="пиксельный кот" 
-    style="position: relative; width: 170px; bottom: 880px; left: -40px;">
-    
-    <img src="{{ url_for('static', filename='images/pixel_cat2.png') }}" 
-    alt="пиксельный кот" 
-    style="width: 70px; position: relative; bottom: 1530px; right: -420px;">
 
-    <img src="{{ url_for('static', filename='images/pixel_cat3.png') }}" 
-    alt="пиксельный кот"
-    style="width: 100px; position: relative; bottom: 1300px; right: -670px;">
-
-    <img src="{{ url_for('static', filename='images/kuda.jpg') }}" alt="куда"
-    alt="пасхалка"
-    style="width: 1000px; position: relative; bottom: -1000px; right: -400px;">
 {% endblock %}
